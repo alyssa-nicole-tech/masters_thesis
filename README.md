@@ -1,18 +1,8 @@
-# Masters_Thesis 
+# Masters Candidacy_Creative Work Activities
 
 # Abstract 
-Ambiguity in social-cultural language exchanges often results in a message receiver misinterpreting meaning from a message deliverer. This paper explores whether it is possible to highlight socio-cultural nuance for message recipients using a combination of quantitative, qualitative, and computational linguistics techniques. Given a corpus of text data, the study decodes the underlying elements of the speaker’s expressions using computational approaches for decoding lexicon semantics. 
+Ambiguity in social-cultural language exchanges often results in a message receiver misinterpreting meaning from a message deliverer. The creative work explores whether it is possible to highlight socio-cultural nuance for message recipients using a combination of qualitative, and computational linguistics techniques. Given a corpus of text data, the study decodes the underlying semantic relationships of the speaker’s expressions.
 
-# Methodology
-What models are used to analyze the dataset?  
-
-Step 1: N-Grams: Lexical Content Trends 
-
-Step 2: Vectorization: Word-Word Matrix Representation - Long and Sparse Word Vectors
-
-Step 3: Logistic Regression Classifier: Logistic Regression Function--> Softmax--> Cross-Entropy Loss--> Stochastic Gradient Descent--> Model Evaluation--> Scoring of Documents of Lexical Trends
-
-Step 4: RoBERTa-Large Fine Tuning: RoBERTa-Large Fine Tuning--> Softmax--> Cross-Entropy Loss--> Stochastic Gradient Descent--> Model Evaluation--> Scoring of Documents of Lexical Trends
 
 
  
